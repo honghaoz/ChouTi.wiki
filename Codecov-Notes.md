@@ -3,7 +3,7 @@
 - https://community.codecov.com/t/swift-package-support/675/4
 
 
-### Codecov badge:
+### Codecov badges
 
 - Codecov: 
 [![codecov](https://codecov.io/github/honghaoz/ChouTi/branch/master/graph/badge.svg?token=BWWP0ROG2A&flag=ChouTiTest&&precision=2)](https://codecov.io/github/honghaoz/ChouTi/tree/master/packages%2FChouTiTest%2FSources?flags%5B0%5D=ChouTiTest&displayType=list)
