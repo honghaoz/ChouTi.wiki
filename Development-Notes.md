@@ -1,11 +1,16 @@
-Define Swift compiler flag via:
+### Define Swift Compiler Flag
+
+When need to conditionally import `XCTest`, like:
+```swift
+#if TEST
+import XCTest
+
+...
+#endif
+```
+
+Can use Swift compiler flags like:
 ```
 swift test -Xswiftc -DTEST
 ```
 
-and in code you can use:
-```swift
-#if TEST
-...
-#endif
-```
