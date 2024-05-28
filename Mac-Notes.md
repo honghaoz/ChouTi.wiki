@@ -1,4 +1,4 @@
-### How to Disable the Stupid Caps Lock Indicator on macOS Sonoma
+# How to Disable the Stupid Caps Lock Indicator on macOS Sonoma
 
 👎
 
