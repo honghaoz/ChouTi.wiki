@@ -1,4 +1,4 @@
-### Define Swift Compiler Flag
+# Define Swift Compiler Flag
 
 When need to conditionally import `XCTest`, like:
 ```swift
